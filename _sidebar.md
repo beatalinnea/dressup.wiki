@@ -2,7 +2,7 @@
 
 ---
 #### Dokumentation
-- [Post Mortem - Slutrapport](/beatalinnea/dressup/wiki/Dokument/Slutrapport)
+- [Post Mortem - Slutrapport](Dokument/Slutrapport)
 - [Projektvision](/Dokument/Projektvision)
 - [Arkitektur och systemdesgin](/Dokument/Arkitektur)
 - [Kravspecifikation](Dokument/Kravspecifikation)
