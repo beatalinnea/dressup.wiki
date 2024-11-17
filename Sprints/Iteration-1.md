@@ -8,8 +8,9 @@ Förra veckan jobbade jag med att färdigställa visionen och lämna in den. Sed
 | Uppgift | Krav | Teststatus | Skattad tid | Verklig tid |
 |---------|------|------------|-------------|-------------|
 | React, youtube / kurs |  |  | 8 | 10 |
-| React, testa, börja implementera |  |  | 8 |  5 |
-| Lägg upp plan för testning, se lärresurser om testning |  |  | 6 |  |
+| React, börja implementera |  |  | 8 |  4 |
+| Lägg upp testplan, testspecifikation |  |  | 5 | 3 |
+| Se lärresurser om testning |  |  | 1 | 1 |
 | Utöka risklista |  |  | 2 | 1 |
 | Utöka product backlog |  |  | 2 | 1 |
 | Läs i kurslitteratur |  |  | 4 | - |
@@ -17,7 +18,7 @@ Förra veckan jobbade jag med att färdigställa visionen och lämna in den. Sed
 | Veckans stand-up |  |  | 1 | 1 |
 | Niklas react-skola |  |  | | 2 |
 | … | … | … | … | … |
-|  |  | Summa | 32 | - |
+|  |  | Summa | 32 | 24 |
 |  |  | Tid sedan föregående iteration |  | 68 |
-|  |  | Tid totalt i projektet |  | ovan + Summa |
+|  |  | Tid totalt i projektet |  | 92 |
 
