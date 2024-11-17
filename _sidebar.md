@@ -2,13 +2,13 @@
 
 ---
 #### Dokumentation
-- [Post Mortem - Slutrapport](/Dokument/Slutrapport)
+- [Post Mortem - Slutrapport](https://github.com/beatalinnea/dressup/wiki/Dokument/Slutrapport)
 - [Projektvision](/Dokument/Projektvision)
 - [Arkitektur och systemdesgin](/Dokument/Arkitektur)
 - [Kravspecifikation](Dokument/Kravspecifikation)
 - [Product Backlog](Dokument/Product-Backlog)
 - [Risklista](/Dokument/Risklista) 
-- [QA: Problem utvärdering](/Dokument/QA:-Problem-Utvärdering) 
+- [QA: Problem utvärdering](/Dokument/QA:-Problem-Utvardering) 
 
 #### Testning
 - [Testspecifikation och testplan](Testning/Testspecifikation-och-testplan)
