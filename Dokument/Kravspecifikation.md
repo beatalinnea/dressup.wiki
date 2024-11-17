@@ -52,8 +52,8 @@
 >Min versionshanteringsstrategi och arbetsflöde.
 
 Jag har två separata kodbaser, en för min frontend och en för min backend. Projekten finns tillgängliga nedan. I båda fallen gör jag commits lokalt på min dator som jag sedan direkt pushar mot main branch.
-* Frontend projekt: https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup
-* Backend projekt: https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup-server
+* Frontend projekt: https://github.com/beatalinnea/dressup/tree/main/frontend
+* Backend projekt: https://github.com/beatalinnea/dressup/tree/main/backend
 * Känsliga uppgifter hanteras som miljövariabler och versionshanteras inte
 
 ### 3.2 Kodstandard
@@ -65,7 +65,7 @@ Jag har två separata kodbaser, en för min frontend och en för min backend. Pr
 ### 3.3 Koddokumentation
 
 * Jag använder mig av JSDoc i båda av mina kodbaser, även om den ser lite annorlunda ut i mitt React projekt mot hur jag skrivit tidigare så dokumenterar jag varje komponent och metod. 
-* För min server, API, har jag även ett response med beskrivning av mina endpoints och vilka metoder som finns tillgängliga samt vad de är till för. (https://cscloud7-134.lnu.se/dressup/api/v1). Se projektets readme.MD fil (https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup-server)
+* För min server, API, har jag även ett response med beskrivning av mina endpoints och vilka metoder som finns tillgängliga samt vad de är till för. (https://cscloud7-134.lnu.se/dressup/api/v1). Se projektets readme.MD fil (https://github.com/beatalinnea/dressup/tree/main/backend)
 
 
 ## 4. Externa krav (non-functional external requirements)

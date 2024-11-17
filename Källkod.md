@@ -1,5 +1,5 @@
 ## Källkod till frontend projekt:
-https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup
+https://github.com/beatalinnea/dressup/tree/main/frontend
 
 ## Källkod till backend projekt:
-https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup-server
+https://github.com/beatalinnea/dressup/tree/main/backend

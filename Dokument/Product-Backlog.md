@@ -1,5 +1,3 @@
-Länk till projektets issues: https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup/-/issues
-
 ## Produktrelaterad:
 
 | Namn | Issue  | Test | Teststatus | Implementerat |
