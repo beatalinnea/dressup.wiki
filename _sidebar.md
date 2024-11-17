@@ -34,7 +34,6 @@
 - [Iteration 8](Iteration-8)
 
 ### Applikationen
-- [Källkod](Källkod)
 - [Demonstrationsfilm](Demonstrationsfilm)
 
 _Editera denna meny genom att klicka på "[Edit siderbar](_sidebar/edit)"_
