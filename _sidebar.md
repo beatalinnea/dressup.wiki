@@ -8,7 +8,7 @@
 - [Kravspecifikation](Kravspecifikation)
 - [Product Backlog](Product-Backlog)
 - [Risklista](Risklista) 
-- [QA: Problem utvärdering](QA:-Problem-Utvardering) 
+- [QA: Problem utvärdering](QA-Problem-Utvardering) 
 
 #### Testning
 - [Testspecifikation och testplan](Testspecifikation-och-testplan)
