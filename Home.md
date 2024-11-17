@@ -1,5 +1,5 @@
 ## dressup - projekt i kursen 1dv613
-
+> OBS! Applikationen är inte längre driftsatt! 
 Jag har valt att kalla mitt projekt dressup. Dressup är en webbapplikation där klientsidan är skriven i react och driftsatt på netlify och serversidan är skrivet som ett API i Express och Node.js och driftsatt på cscloud / NGINX. 
 
 ### Kommentarer:
