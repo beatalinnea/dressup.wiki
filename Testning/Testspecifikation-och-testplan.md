@@ -593,7 +593,7 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 #### Teststeg / indata
 * Klicka på 'register'
 * Skriv in uppgifter enligt bilden nedan (lösenord 'kallekallekalle')
-![Skärmavbild_2023-06-01_kl._14.02.16](uploads/b025d52b3d6955fb26a6f02d1c953a3d/Skärmavbild_2023-06-01_kl._14.02.16.png)
+![](https://github.com/beatalinnea/dressup/blob/main/img/b025d52b3d6955fb26a6f02d1c953a3d/Sk%C3%A4rmavbild_2023-06-01_kl._14.02.16.png)
 * klicka på 'register'
 #### Förväntad utdata
 * Applikationen visar flash meddelande 'Invalid input'
@@ -608,7 +608,7 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 > Förutsättning: Du befinner dig på applikationens 'build' sida och är inloggad. Du har uppladdade bilder för 'tops' och 'shoes' men inte 'pants'
 #### Teststeg / indata
 * Du ser en vy motsvarande detta:
-![Skärmavbild_2023-06-01_kl._14.07.01](uploads/3fce666f3631daf88d817c0b0698e099/Skärmavbild_2023-06-01_kl._14.07.01.png)
+![](https://github.com/beatalinnea/dressup/blob/main/img/3fce666f3631daf88d817c0b0698e099/Sk%C3%A4rmavbild_2023-06-01_kl._14.07.01.png)
 * Klicka på 'save look'
 #### Förväntad utdata
 * Applikationen visar flash meddelande 'Outfit is not complete'
@@ -623,7 +623,7 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 #### Teststeg / indata
 * Titta i inspektions verktyget i webbläsaren (Chrome 113), under Applikation -> Storage -> Cookies
 * Du ser detta, eller motsvarande:
-![Skärmavbild_2023-06-01_kl._14.09.39](uploads/dda15048505eeab83e2291c24e641f2c/Skärmavbild_2023-06-01_kl._14.09.39.png)
+![](https://github.com/beatalinnea/dressup/blob/main/img/dda15048505eeab83e2291c24e641f2c/Sk%C3%A4rmavbild_2023-06-01_kl._14.09.39.png)
 * Du gör en refresh
 #### Förväntad utdata
 * Kakan finns kvar enligt bilden ovan
@@ -644,7 +644,7 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 * Du tittar i Applikation -> Storage -> Cookies
 #### Förväntad utdata
 * Kakan finns inte kvar utan du har denna vyn, eller motsvarande:
-![Skärmavbild_2023-06-01_kl._14.12.44](uploads/e3760e7530fba5e436cfadc154272a22/Skärmavbild_2023-06-01_kl._14.12.44.png)
+![](https://github.com/beatalinnea/dressup/blob/main/img/e3760e7530fba5e436cfadc154272a22/Sk%C3%A4rmavbild_2023-06-01_kl._14.12.44.png)
 * Du är fortfarande utloggad på applikationen
 #### Testat: 
 | När testat | Test OK |
@@ -661,7 +661,7 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 * Klicka på dokumentet med username: 'bealoppan'
 #### Förväntad utdata
 * Lösenordet är inte 'bealoppan1', det är krypterat.
-![Skärmavbild_2023-06-01_kl._14.17.30](uploads/48f34287188dab7d77bc9704e92b622b/Skärmavbild_2023-06-01_kl._14.17.30.png)
+![](https://github.com/beatalinnea/dressup/blob/main/img/48f34287188dab7d77bc9704e92b622b/Sk%C3%A4rmavbild_2023-06-01_kl._14.17.30.png)
 #### Testat: 
 | När testat | Test OK |
 | ------ | ------ |
@@ -670,7 +670,7 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 ### TC8.6 - Lösenord hashas och saltas innan lagring
 > Scenario: Applikationens serversida lagrar inte känsliga uppgifter
 #### Teststeg / indata
-* Gå till serversidans källkod (https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup-server)
+* Gå till serversidans källkod
 * Öppna src -> models -> user.js
 #### Förväntad utdata
 * Överst i koden finns `import bcrypt from 'bcrypt'`
