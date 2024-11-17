@@ -6,7 +6,7 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 - Testmiljö: Chrome 113, Node 19.2.0, NPM 8.19.3, React 18.2.0
 - Testas i utvecklingmiljö: serversidans kod på localhost:5000, klientsidans kod på localhost:3000            
 - Testas i driftsatt miljö: serversidans kod (https://cscloud7-134.lnu.se/dressup/api/v1), klientsidans kod (https://i-am-dressup.netlify.app/)        
-- Automatiskt enhetstest: testing-library/react ^13.4.0 (Metoden som testas innehåller if satser och finns i dressup klientside kod (https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup) och testar komponenten 'LookPart.js')
+- Automatiskt enhetstest: testing-library/react ^13.4.0 och testar komponenten 'LookPart.js')
 - Version kommer ändras per iteration, och visa på olika stadier av applikationen som är under ständig utveckling. Vid sista iterationen kommer slutversionen av applikationen att testas och därför anges v1.0.0.
 
 # Manuell testning:
