@@ -95,4 +95,4 @@
 | TC9.2     | OK |
 | TC9.3     | OK |
 | PASS      | 3/3 |
->Kommentarer: Har nu implementerat automatiskt enhetstest med React testing library. Metoden som testas innehåller if satser och finns i klientsidans källkod (https://gitlab.lnu.se/1dv613/student/be222gr/projects/dressup) och under src -> components -> LookPart.js
+>Kommentarer: Har nu implementerat automatiskt enhetstest med React testing library. Metoden som testas innehåller if satser och finns i klientsidans källkod under src -> components -> LookPart.js
