@@ -2,7 +2,7 @@
 
 ---
 #### Dokumentation
-- [Post Mortem - Slutrapport](Dokument/Slutrapport.md)
+- [Post Mortem - Slutrapport](Slutrapport)
 - [Projektvision](/Dokument/Projektvision)
 - [Arkitektur och systemdesgin](/Dokument/Arkitektur)
 - [Kravspecifikation](Dokument/Kravspecifikation)
