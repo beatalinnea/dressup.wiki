@@ -7,6 +7,7 @@ Jag har valt att kalla mitt projekt dressup. Dressup är en webbapplikation där
 
 ### Hur använder man dressup?
 Dressup är nåbar under sin url som finns angiven här ovan samt under 'Körbar version av applikationen'. Dressup är en PWA, och är då installerbar. I projektets ena repo finns en mapp med exempelbilder som man kan använda till applikationen för att ladda upp bilder, om man inte vill leta upp egna.
+/Users/beata/Desktop/dressup.wiki/uploads/f06d81825a97f1744aad68be1647bc0a/Skärmavbild_2023-06-02_kl._15.17.53.png
 ![Skärmavbild_2023-06-02_kl._15.17.53](uploads/f06d81825a97f1744aad68be1647bc0a/Skärmavbild_2023-06-02_kl._15.17.53.png)
 Dressup kan bara erbjuda sin fulla funktionalitet till registrerade och inloggade användare.         
 ![Skärmavbild_2023-05-30_kl._15.35.13](uploads/06fce67b030f596cae4e9b4c2cceee52/Skärmavbild_2023-05-30_kl._15.35.13.png)        
